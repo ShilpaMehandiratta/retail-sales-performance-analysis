@@ -53,3 +53,6 @@ An end-to-end data analytics project using a fictional retail sales dataset to a
 
 ## Note
 This project uses fictional practice data created for educational and portfolio purposes. It does not represent actual company sales.
+## Dashboard Preview
+
+![Sales Performance Dashboard](screenshots/Dashboard_screenshot.png)
